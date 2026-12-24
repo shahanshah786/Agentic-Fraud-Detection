@@ -1,0 +1,5 @@
+python-dotenv
+mcp
+google-genai
+httpx2
+requests

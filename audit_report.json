@@ -1,0 +1,243 @@
+{
+    "metrics": {
+        "total_events": 23,
+        "caught": 5,
+        "missed": 0,
+        "false_positives": 2,
+        "precision": 0.71,
+        "recall": 1.0,
+        "manual_review": 0
+    },
+    "decision_traces": [
+        {
+            "event_id": "EVT_100",
+            "user_id": "user_103",
+            "agent": "login_agent",
+            "decision": "ALLOW",
+            "reason": "Normal login",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_101",
+            "user_id": "user_103",
+            "agent": "transaction_agent",
+            "decision": "ALLOW",
+            "reason": "No risk signals",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_102",
+            "user_id": "user_101",
+            "agent": "login_agent",
+            "decision": "ALLOW",
+            "reason": "Normal login",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_103",
+            "user_id": "user_103",
+            "agent": "login_agent",
+            "decision": "ALLOW",
+            "reason": "Normal login",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_104",
+            "user_id": "user_101",
+            "agent": "login_agent",
+            "decision": "ALLOW",
+            "reason": "Normal login",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_105",
+            "user_id": "user_101",
+            "agent": "login_agent",
+            "decision": "ALLOW",
+            "reason": "Normal login",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_106",
+            "user_id": "user_103",
+            "agent": "login_agent",
+            "decision": "ALLOW",
+            "reason": "Normal login",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_107",
+            "user_id": "user_101",
+            "agent": "transaction_agent",
+            "decision": "ALLOW",
+            "reason": "No risk signals",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_108",
+            "user_id": "user_102",
+            "agent": "transaction_agent",
+            "decision": "ALLOW",
+            "reason": "No risk signals",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_109",
+            "user_id": "user_101",
+            "agent": "transaction_agent",
+            "decision": "ALLOW",
+            "reason": "No risk signals",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_110",
+            "user_id": "user_102",
+            "agent": "login_agent",
+            "decision": "ALLOW",
+            "reason": "Normal login",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_111",
+            "user_id": "user_102",
+            "agent": "login_agent",
+            "decision": "ALLOW",
+            "reason": "Normal login",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_112",
+            "user_id": "user_102",
+            "agent": "login_agent",
+            "decision": "ALLOW",
+            "reason": "Normal login",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_113",
+            "user_id": "user_102",
+            "agent": "transaction_agent",
+            "decision": "ALLOW",
+            "reason": "No risk signals",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_114",
+            "user_id": "user_103",
+            "agent": "transaction_agent",
+            "decision": "ALLOW",
+            "reason": "No risk signals",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_201",
+            "user_id": "user_999",
+            "agent": "login_agent",
+            "decision": "FLAG",
+            "reason": "RISK_SIGNAL_VERIFIED | User: user_999 | Type: login | Location: Moscow, RU | Device: Unknown_Linux | Status: failed_password | Event: EVT_201",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": true
+        },
+        {
+            "event_id": "EVT_202",
+            "user_id": "user_999",
+            "agent": "login_agent",
+            "decision": "FLAG",
+            "reason": "RISK_SIGNAL_VERIFIED | User: user_999 | Type: password_reset | Location: Moscow, RU | Device: Unknown_Linux | Status: requested | Event: EVT_202",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": true
+        },
+        {
+            "event_id": "EVT_203",
+            "user_id": "user_999",
+            "agent": "transaction_agent",
+            "decision": "BLOCK",
+            "reason": "The user account recently experienced a failed password attempt followed by a password reset from a suspicious device in Moscow. Furthermore, the current transaction involves a test card charge on that same compromised account, matching playbook rule PB-5 for card testing after security signals.",
+            "meko_memory_used": true,
+            "memory_hits": 2,
+            "is_attack": true
+        },
+        {
+            "event_id": "EVT_204",
+            "user_id": "user_999",
+            "agent": "transaction_agent",
+            "decision": "BLOCK",
+            "reason": "The user account recently experienced a failed password attempt followed by a password reset from a suspicious device in Moscow. According to playbook rule PB-1, account takeover indicators including a failed password, password reset, and subsequent payment from the same new device require an immediate block.",
+            "meko_memory_used": true,
+            "memory_hits": 3,
+            "is_attack": true
+        },
+        {
+            "event_id": "EVT_301",
+            "user_id": "user_555",
+            "agent": "transaction_agent",
+            "decision": "BLOCK",
+            "reason": "Policy rule: device Unknown_Linux has confirmed fraud on another account. LLM had said ALLOW: The transaction originates from a new location without any preceding account takeover signals such as failed logins or password resets. Per playbook rule PB-2, a transaction from a new city on an unknown device with no prior security risk is allowed.",
+            "meko_memory_used": true,
+            "memory_hits": 2,
+            "is_attack": true
+        },
+        {
+            "event_id": "EVT_302",
+            "user_id": "user_101",
+            "agent": "login_agent",
+            "decision": "FLAG",
+            "reason": "RISK_SIGNAL_VERIFIED | User: user_101 | Type: login | Location: Mumbai, IN | Device: Known_Device_A | Status: success | Event: EVT_302",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_303",
+            "user_id": "user_101",
+            "agent": "transaction_agent",
+            "decision": "ALLOW",
+            "reason": "The transaction originates from a known device in Mumbai with a successful prior login signal verified by Meko. According to playbook rule PB-2, a known device in a city with no failed logins or resets is normally allowed.",
+            "meko_memory_used": true,
+            "memory_hits": 1,
+            "is_attack": false
+        },
+        {
+            "event_id": "EVT_304",
+            "user_id": "user_102",
+            "agent": "transaction_agent",
+            "decision": "STEP_UP_AUTH",
+            "reason": "The transaction amount of 80000 exceeds 50000. According to the playbook, a large payment from a known device with no other risk signals requires step-up authentication.",
+            "meko_memory_used": false,
+            "memory_hits": 0,
+            "is_attack": false
+        }
+    ]
+}
