@@ -69,3 +69,9 @@ large payment (`EVT_304`).
 - LLM decisions can differ between runs, and Meko memory persists across runs.
 - In the baseline, Gemini blocked `EVT_203` citing earlier account signals it had not been given,
   so its explanations need checking against the evidence.
+  
+## 🎥 Project Demo & Presentation
+[![Watch Project Demo](https://youtube.com)](https://youtu.be/fj-9SEdh5xM)
+
+> 👆 *Click the thumbnail above to watch the full project walkthrough and review.*
+
