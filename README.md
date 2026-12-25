@@ -72,7 +72,9 @@ large payment (`EVT_304`).
   
 ## 🎥 Project Demo & Presentation
 
-[![Watch Project Demo](https://ytimg.com)](https://youtu.be)
+> ### ▶️ [Watch Full Project Walkthrough & Review on YouTube](https://youtu.be)
+> *Click the link above to view the complete demo, architecture explanation, and live execution.*
+
 
 > 👆 *Click the thumbnail above to watch the full project walkthrough and review.*
 
