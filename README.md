@@ -76,9 +76,6 @@ large payment (`EVT_304`).
 > *Click the link above to view the complete demo, architecture explanation, and live execution.*
 
 
-> 👆 *Click the thumbnail above to watch the full project walkthrough and review.*
-
-
 
 
 
