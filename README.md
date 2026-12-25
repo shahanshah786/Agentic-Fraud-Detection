@@ -71,7 +71,10 @@ large payment (`EVT_304`).
   so its explanations need checking against the evidence.
   
 ## 🎥 Project Demo & Presentation
-[![Watch Project Demo](https://ytimg.com)](https://youtu.be/fj-9SEdh5xM)
+
+[![Watch Project Demo](https://ytimg.com)](https://youtu.be)
+
+> 👆 *Click the thumbnail above to watch the full project walkthrough and review.*
 
 
 
