@@ -75,6 +75,5 @@ large payment (`EVT_304`).
   <img src="https://ytimg.com" alt="Watch Project Demo" width="560" />
 </a>
 
-> 👆 *Click the thumbnail above to watch the full project walkthrough and review.*
 
 
